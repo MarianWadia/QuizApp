@@ -37,8 +37,6 @@ function App() {
   }, [masteredQuestions]);
 
   const saveWrongAnswer = useCallback((question, userSelectedOption) => {
-    const existingIndex = wrongAnswers.findIndex(wa => wa.questionId === question.id);
-    
     const wrongAnswer = {
       questionId: question.id,
       question: question.question,
@@ -50,14 +48,24 @@ function App() {
       savedAt: Date.now()
     };
 
-    if (existingIndex >= 0) {
-      const updated = [...wrongAnswers];
-      updated[existingIndex] = wrongAnswer;
-      setWrongAnswers(updated);
-    } else {
-      setWrongAnswers([...wrongAnswers, wrongAnswer]);
-    }
-  }, [wrongAnswers]);
+    setWrongAnswers(prevWrongAnswers => {
+      const existingIndex = prevWrongAnswers.findIndex(wa => wa.questionId === question.id);
+      if (existingIndex >= 0) {
+        const updated = [...prevWrongAnswers];
+        updated[existingIndex] = wrongAnswer;
+        return updated;
+      } else {
+        return [...prevWrongAnswers, wrongAnswer];
+      }
+    });
+    
+    setMasteredQuestions(prevMasteredQuestions => {
+      if (prevMasteredQuestions.includes(question.id)) {
+        return prevMasteredQuestions.filter(id => id !== question.id);
+      }
+      return prevMasteredQuestions;
+    });
+  }, []);
 
   function handleOptionClick(optionPressed){
     if(selectedOption) return;
