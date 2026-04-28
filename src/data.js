@@ -1,6 +1,7 @@
 export const questions = [
     {
         id: 1,
+        category: "Geography",
         question: "What is the capital of France?",
         answerId: 3,
         options: [
@@ -12,6 +13,7 @@ export const questions = [
       },
       {
         id: 2,
+        category: "Literature",
         question: "Who wrote the novel 'To Kill a Mockingbird'?",
         answerId: 2,
         options: [
@@ -23,6 +25,7 @@ export const questions = [
       },
       {
         id: 3,
+        category: "Chemistry",
         question: "What is the chemical symbol for gold?",
         answerId: 3,
         options: [
@@ -34,6 +37,7 @@ export const questions = [
       },
       {
         id: 4,
+        category: "Film",
         question: "Who directed the movie 'The Godfather'?",
         answerId: 1,
         options: [
@@ -45,6 +49,7 @@ export const questions = [
       },
       {
         id: 5,
+        category: "Art",
         question: "Who painted the 'Mona Lisa'?",
         answerId: 1,
         options: [
@@ -56,6 +61,7 @@ export const questions = [
       },
       {
         id: 6,
+        category: "Biology",
         question: "What is the largest organ in the human body?",
         answerId: 4,
         options: [
@@ -67,6 +73,7 @@ export const questions = [
       },
       {
         id: 7,
+        category: "Physics",
         question: "What is the smallest particle in an element that retains the properties of that element?",
         answerId: 2,
         options: [
@@ -78,6 +85,7 @@ export const questions = [
       },
       {
         id: 8,
+        category: "Geography",
         question: "What is the capital of Canada?",
         answerId: 3,
         options: [
@@ -89,6 +97,7 @@ export const questions = [
       },
       {
         id: 9,
+        category: "Geography",
         question: "What is the largest continent by land area?",
         answerId: 1,
         options: [
@@ -100,6 +109,7 @@ export const questions = [
       },
       {
         id: 10,
+        category: "Art",
         question: "Who painted the 'Starry Night'?",
         answerId: 2,
         options: [
@@ -111,6 +121,7 @@ export const questions = [
       },
       {
         id: 11,
+        category: "Web Development",
         question: "What does HTML stand for?",
         answerId: 1,
         options: [
@@ -122,6 +133,7 @@ export const questions = [
       },
       {
         id: 12,
+        category: "Web Development",
         question: "What does CSS stand for?",
         answerId: 2,
         options: [
@@ -133,6 +145,7 @@ export const questions = [
       },
       {
         id: 13,
+        category: "Web Development",
         question: "What does DOM stand for?",
         answerId: 3,
         options: [
@@ -144,6 +157,7 @@ export const questions = [
       },
       {
         id: 14,
+        category: "Web Development",
         question: "What is a CSS framework?",
         answerId: 2,
         options: [
@@ -155,6 +169,7 @@ export const questions = [
       },
       {
         id: 15,
+        category: "Web Development",
         question: "What is a CSS preprocessor?",
         answerId: 1,
         options: [
@@ -166,6 +181,7 @@ export const questions = [
       },
       {
         id: 16,
+        category: "Web Development",
         question: "What is a responsive website design?",
         answerId: 3,
         options: [
@@ -177,6 +193,7 @@ export const questions = [
       },
       {
         id: 17,
+        category: "Web Development",
         question: "What is a CSS selector?",
         answerId: 2,
         options: [
@@ -188,6 +205,7 @@ export const questions = [
       },
       {
         id: 18,
+        category: "Web Development",
         question: "What is a JavaScript library?",
         answerId: 3,
         options: [
@@ -199,6 +217,7 @@ export const questions = [
       },
       {
         id: 19,
+        category: "Web Development",
         question: "What is a JavaScript framework?",
         answerId: 1,
         options: [
@@ -210,6 +229,7 @@ export const questions = [
       },
       {
         id: 20,
+        category: "Web Development",
         question: "What is a front-end developer?",
         answerId: 2,
         options: [
